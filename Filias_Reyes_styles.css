@@ -1,0 +1,49 @@
+h1{
+    display: flex;
+    justify-content: center;
+}
+
+.grupo1 {
+    width: 600px;
+    height: 300px;
+    background-color: rgb(146, 232, 166);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.grupo2 {
+    width: 600px;
+    height: 300px;
+    background-color: rgb(27, 179, 255);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.grupo3 {
+    width: 600px;
+    height: 300px;
+    background-color: rgb(255, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.aclaracion {
+    width: 600px;
+    height: 100px;
+    background-color: rgb(255, 183, 0);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.igualdad {
+    width: 150px;
+    height: 150px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    border-radius: 15%;
+}
